@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Clothing-Demo",
+    "slug": "clothing-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/image.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+
+    "web": {
+      "favicon": "./assets/logo without letter.png"
+    },
+
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/image.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ]
+  }
+}
